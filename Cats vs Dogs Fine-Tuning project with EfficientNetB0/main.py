@@ -6,7 +6,7 @@ import random
 from tensorflow.keras.preprocessing import image
 
 # 1. Configuration & Load Model
-model_path = 'best_trained_model.keras'
+model_path = 'efficientnetb0_cats_vs_dogs.keras'
 test_images_dir = "test_images/" 
 
 model = tf.keras.models.load_model(model_path)
